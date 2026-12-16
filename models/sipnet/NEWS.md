@@ -6,6 +6,9 @@
     when the analysis is below litter. When `TotSoilCarb` is not assimilated,
     `read_restart.SIPNET` now carries the forecast soil pool forward instead of
     leaving `soilInit` at the template value.
+* `write_restart.SIPNET` now stops with an error for SIPNET v2 and later. It
+    restarts by rewriting the initial values in `sipnet.param`, which carries
+    only part of the model state, so it is only supported for SIPNET v1.x.
 * `model2netcdf.SIPNET` now also writes `soil_organic_carbon_content`, the
     soil carbon pool alone. `TotSoilCarb` is unchanged and still includes the
     litter pool, so it is not comparable to a measured soil organic carbon

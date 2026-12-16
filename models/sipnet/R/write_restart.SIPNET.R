@@ -3,6 +3,13 @@
 ##' Write restart files for SIPNET.
 ##' WARNING: Some variables produce illegal values < 0 and have been hardcoded to correct these values!!
 ##'
+##' @details
+##' This restarts SIPNET by writing the analysis into the initial values in
+##' `sipnet.param`, which carries only part of the model state. It is only
+##' supported for SIPNET v1.x (`settings$model$revision` below 2.0) and stops
+##' with an error for later versions, which should restart from SIPNET restart
+##' files instead.
+##'
 ##' @author Ann Raiho \email{araiho@@nd.edu}
 ##'
 ##' @param outdir output directory
@@ -22,6 +29,13 @@
 ##' @export
 write_restart.SIPNET <- function(outdir, runid, start.time, stop.time, settings, new.state,
                                  RENAME = TRUE, new.params = FALSE, inputs, verbose = FALSE) {
+
+  if (parse_sipnet_version(settings$model$revision) >= "2.0") {
+    PEcAn.logger::logger.severe(
+      "write_restart.SIPNET restarts by rewriting the initial values in sipnet.param,",
+      "which is only supported for SIPNET v1.x. SIPNET", settings$model$revision,
+      "should restart from SIPNET restart files instead.")
+  }
 
   rundir <- settings$host$rundir
   variables <- colnames(new.state)
