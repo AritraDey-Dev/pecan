@@ -1,0 +1,23 @@
+# write.config.SIPNET: base 0b807410 vs target 69131cf9, same inputs, same output root
+## target build run
+PEcAn.SIPNET loaded from /tmp/sipnet-v1test.etku/lib_target 
+revision missing  -> files: job.sh, sipnet.in, sipnet.param, sipnet.param-spatial
+revision empty    -> files: job.sh, sipnet.in, sipnet.param, sipnet.param-spatial
+revision git      -> files: job.sh, sipnet.in, sipnet.param, sipnet.param-spatial
+revision r102319  -> files: job.sh, sipnet.in, sipnet.param, sipnet.param-spatial
+revision r136     -> files: job.sh, sipnet.in, sipnet.param, sipnet.param-spatial
+revision ssr      -> files: job.sh, sipnet.in, sipnet.param, sipnet.param-spatial
+revision v1       -> files: job.sh, sipnet.in, sipnet.param, sipnet.param-spatial
+revision V1.3     -> files: job.sh, sipnet.in, sipnet.param, sipnet.param-spatial
+revision bogus    -> files: job.sh, sipnet.in, sipnet.param, sipnet.param-spatial
+revision v2.0.2   -> files: job.sh, sipnet.in, sipnet.param
+revision v2.2.0   -> files: job.sh, sipnet.in, sipnet.param
+## warnings (base, then target)
+   Unrecognized model revision ' '; defaulting to SIPNET v1 
+   Unrecognized model revision ' bogus '; defaulting to SIPNET v1 
+   Unrecognized model revision ' '; defaulting to SIPNET v1 
+   Unrecognized model revision ' bogus '; defaulting to SIPNET v1 
+## diff -r <base outputs> <target outputs>  (42 files across 11 revisions)
+no differences: every generated job.sh / sipnet.in / sipnet.param / sipnet.param-spatial is byte-identical
+## sanity: version routing is real (v1 vs v2.2.0 sipnet.in differ in target)
+v1 and v2.2.0 sipnet.in differ (v1 template vs v2 template)

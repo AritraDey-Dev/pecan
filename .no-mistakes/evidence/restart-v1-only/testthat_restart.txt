@@ -1,0 +1,25 @@
+# models/sipnet/tests/testthat/test-restart.SIPNET.R
+## against target 69131cf9 (testthat::test_local('models/sipnet', filter = 'restart.SIPNET'))
+══ Results ═════════════════════════════════════════════════════════════════════
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 11 ]
+                                                                          test
+1 TotSoilCarb analysis restarts as soil + litter without counting litter twice
+2             soil pool is carried forward when TotSoilCarb is not assimilated
+3    TotSoilCarb analysis below litter carbon restarts with an empty soil pool
+4           write_restart.SIPNET stops for SIPNET v2 before changing any files
+  nb failed skipped error
+1  4      0   FALSE FALSE
+2  2      0   FALSE FALSE
+3  2      0   FALSE FALSE
+4  3      0   FALSE FALSE
+
+## same test file against the base 0b807410 build (regression check: the v2 test must fail there)
+── 1. Failure ('test-restart.SIPNET.R:88:3'): write_restart.SIPNET stops for SIP
+`write_restart.SIPNET(...)` did not throw an error.
+── 2. Failure ('test-restart.SIPNET.R:95:3'): write_restart.SIPNET stops for SIP
+── 3. Failure ('test-restart.SIPNET.R:96:3'): write_restart.SIPNET stops for SIP
+  nb failed error
+1  4      0 FALSE
+2  2      0 FALSE
+3  2      0 FALSE
+4  3      3 FALSE

@@ -1,0 +1,63 @@
+== build: target 69131cf9 (this change) | PEcAn.SIPNET loaded from /tmp/sipnet-v1test.etku/lib_target 
+-- revision <missing>
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision 'git'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision '136'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision 'v1'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision '1.9.9'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+   Unrecognized model revision ' bogus-rev '; defaulting to SIPNET v1 
+   Unrecognized model revision ' bogus-rev '; defaulting to SIPNET v1 
+-- revision 'bogus-rev'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+2026-12-16 16:23:21.908711 SEVERE [write_restart.SIPNET] : 
+-- revision 'v2.0'
+   result:         ERROR: write_restart.SIPNET restarts by rewriting the initial values in sipnet.param, which is only supported for SIPNET v1.x. SIPNET v2.0 should restart from SIPNET restart files instead. 
+   out/run1:       sipnet.out 
+   run/run1:       sipnet.clim, sipnet.param 
+   sipnet.param:   UNCHANGED | soilInit = NA | litterInit = NA 
+2026-12-16 16:23:21.943419 SEVERE [write_restart.SIPNET] : 
+-- revision '2.0.0'
+   result:         ERROR: write_restart.SIPNET restarts by rewriting the initial values in sipnet.param, which is only supported for SIPNET v1.x. SIPNET 2.0.0 should restart from SIPNET restart files instead. 
+   out/run1:       sipnet.out 
+   run/run1:       sipnet.clim, sipnet.param 
+   sipnet.param:   UNCHANGED | soilInit = NA | litterInit = NA 
+2026-12-16 16:23:21.976386 SEVERE [write_restart.SIPNET] : 
+-- revision 'V2.1'
+   result:         ERROR: write_restart.SIPNET restarts by rewriting the initial values in sipnet.param, which is only supported for SIPNET v1.x. SIPNET V2.1 should restart from SIPNET restart files instead. 
+   out/run1:       sipnet.out 
+   run/run1:       sipnet.clim, sipnet.param 
+   sipnet.param:   UNCHANGED | soilInit = NA | litterInit = NA 
+2026-12-16 16:23:22.012627 SEVERE [write_restart.SIPNET] : 
+-- revision 'v2.2.0'
+   result:         ERROR: write_restart.SIPNET restarts by rewriting the initial values in sipnet.param, which is only supported for SIPNET v1.x. SIPNET v2.2.0 should restart from SIPNET restart files instead. 
+   out/run1:       sipnet.out 
+   run/run1:       sipnet.clim, sipnet.param 
+   sipnet.param:   UNCHANGED | soilInit = NA | litterInit = NA 
+2026-12-16 16:23:22.045279 SEVERE [write_restart.SIPNET] : 
+-- revision '3'
+   result:         ERROR: write_restart.SIPNET restarts by rewriting the initial values in sipnet.param, which is only supported for SIPNET v1.x. SIPNET 3 should restart from SIPNET restart files instead. 
+   out/run1:       sipnet.out 
+   run/run1:       sipnet.clim, sipnet.param 
+   sipnet.param:   UNCHANGED | soilInit = NA | litterInit = NA 

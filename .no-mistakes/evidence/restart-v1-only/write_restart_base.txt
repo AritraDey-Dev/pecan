@@ -1,0 +1,57 @@
+== build: base 0b807410 (before change) | PEcAn.SIPNET loaded from /tmp/sipnet-v1test.etku/lib_base 
+-- revision <missing>
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision 'git'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision '136'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision 'v1'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision '1.9.9'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+   Unrecognized model revision ' bogus-rev '; defaulting to SIPNET v1 
+-- revision 'bogus-rev'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param, sipnet.param-spatial 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision 'v2.0'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision '2.0.0'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision 'V2.1'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision 'v2.2.0'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
+-- revision '3'
+   result:         completed 
+   out/run1:       sipnet.2002-01-02.out 
+   run/run1:       job.sh, sipnet_2002_2002.param, sipnet.in, sipnet.param 
+   sipnet.param:   rewritten | soilInit = 14600 | litterInit = 400 
