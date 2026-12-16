@@ -49,8 +49,8 @@ WARNING: Some variables produce illegal values < 0 and have been hardcoded to co
 This restarts SIPNET by writing the analysis into the initial values in
 \code{sipnet.param}, which carries only part of the model state. It is only
 supported for SIPNET v1.x (\code{settings$model$revision} below 2.0) and stops
-with an error for later versions, which should restart from SIPNET restart
-files instead.
+with an error for later versions. SDA restarts from SIPNET restart files for
+2.2.0 and later are tracked in PecanProject/pecan#4360.
 }
 \author{
 Ann Raiho \email{araiho@nd.edu}

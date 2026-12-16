@@ -95,3 +95,13 @@ test_that("write_restart.SIPNET stops for SIPNET v2 before changing any files", 
   expect_true(file.exists(file.path(t$base, "out", "run1", "sipnet.out")))
   expect_equal(readLines(param_file), before)
 })
+
+test_that("parse_sipnet_version treats 2.0 and later as v2 and legacy revisions as v1", {
+  expect_equal(parse_sipnet_version("v2.0.0"), numeric_version("2.0.0"))
+  expect_true(parse_sipnet_version("2.0") >= "2.0")
+  expect_true(parse_sipnet_version("v1.3") < "2.0")
+  for (legacy in list(NULL, "r136", "136", "102319", "ssr", "git")) {
+    expect_equal(parse_sipnet_version(legacy), numeric_version("1.0"))
+  }
+  expect_equal(suppressWarnings(parse_sipnet_version("unk")), numeric_version("1.0"))
+})

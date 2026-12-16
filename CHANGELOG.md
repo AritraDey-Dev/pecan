@@ -68,7 +68,7 @@ For more information about this file see also [Keep a Changelog](http://keepacha
 
 ### Changed
 
-- `PEcAn.SIPNET::write_restart.SIPNET()` now stops with an error for SIPNET v2 and later. It restarts by rewriting the initial values in `sipnet.param`, which carries only part of the model state; those versions should restart from SIPNET restart files.
+- `PEcAn.SIPNET::write_restart.SIPNET()` now stops with an error for SIPNET v2 and later. It restarts by rewriting the initial values in `sipnet.param`, which carries only part of the model state; SDA restarts from SIPNET restart files for 2.2.0 and later are tracked in #4360.
 - Sensitivity analysis runs are now written by `write.ensemble.configs`; `write.sa.configs` has been removed. The run design carries labels saying which parameter and quantile each run is, and the run ids, database entries and manifest rows are built from those.
 - Added `ensemble_downscale()`, a refactored version of `SDA_downscale()`.
 - `PEcAn.uncertainty::get.parameter.samples()`: replaced the `save_to_disk` flag (from #3860) with an `outdir` argument (default `settings$outdir`) controlling whether `samples.Rdata` is written; `outdir = NULL` skips the save. Existing callers are unaffected (@omkarrr2533, #4016)
