@@ -13,7 +13,8 @@ parse_sipnet_version <- function(revision) {
   sipnet_version <- numeric_version(rev_clean, strict = FALSE)
   if (is.na(sipnet_version)) {
     PEcAn.logger::logger.warn(
-      "Unrecognized model revision '", revision, "'; defaulting to SIPNET v1")
+      "Unrecognized model revision '", revision, "'; defaulting to SIPNET v1"
+    )
     sipnet_version <- numeric_version("1.0")
   }
   sipnet_version

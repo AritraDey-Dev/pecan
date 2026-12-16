@@ -34,7 +34,8 @@ write_restart.SIPNET <- function(outdir, runid, start.time, stop.time, settings,
     PEcAn.logger::logger.severe(
       "write_restart.SIPNET restarts by rewriting the initial values in sipnet.param,",
       "which is only supported for SIPNET v1.x. SIPNET", settings$model$revision,
-      "should restart from SIPNET restart files instead.")
+      "should restart from SIPNET restart files instead."
+    )
   }
 
   rundir <- settings$host$rundir
