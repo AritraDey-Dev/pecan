@@ -47,10 +47,13 @@ WARNING: Some variables produce illegal values < 0 and have been hardcoded to co
 }
 \details{
 This restarts SIPNET by writing the analysis into the initial values in
-\code{sipnet.param}, which carries only part of the model state. It is only
-supported for SIPNET v1.x (\code{settings$model$revision} below 2.0) and stops
-with an error for later versions. SDA restarts from SIPNET restart files for
-2.2.0 and later are tracked in PecanProject/pecan#4360.
+\code{sipnet.param}. It is only supported for SIPNET v1.x
+(\code{settings$model$revision} below 2.0) and stops with an error for later
+versions.
+
+Note that parameter-based restarts used by SIPNET v1
+do not preserve the complete model state and therefore restarted v1 simulations will differ from
+continuous simulations.
 }
 \author{
 Ann Raiho \email{araiho@nd.edu}

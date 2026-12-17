@@ -58,12 +58,15 @@ a symbolic link to that path.
 }
 \section{Model version specification}{
 \code{write.config.SIPNET()} matches its output format to the version of Sipnet
-listed in \code{settings$model$revision}. This should be a numeric version
-(e.g. \verb{2.0.1}) and needs to match the version of your Sipnet binary.
+listed in \code{settings$model$revision}. This should be the SemVer version
+(e.g. \verb{2.2.0}) of your Sipnet binary; a leading \code{v} and a pre-release or
+build suffix are accepted and ignored, so \code{v2.2.0-alpha1} is read as 2.2.0.
 You can check your binary's version by running
 \code{./path/to/your/sipnet --version}, which should report something similar
-to \verb{SIPNET version 2.0.0 (4baf19a66c)}. If it says "illegal option" then you
-have Sipnet 1.x and can report the version as "v1".
+to \verb{SIPNET version 2.2.0 (4baf19a66c)}. If it says "illegal option" then you
+have Sipnet 1.x and can report the version as "v1". Sipnet v2 is supported
+from 2.2.0: 2.0.x and 2.1.x, and revisions that are not a version or a
+legacy v1 name, stop with an error.
 }
 
 \section{Command line arguments}{
@@ -71,7 +74,7 @@ SIPNET run-time options can be passed through a named list via
 \code{settings$model$options}. For example, this...\if{html}{\out{
 <model>
  <binary>path/to/sipnet</binary>
- <revision>2.0.2</revision>
+ <revision>2.2.0</revision>
  <options>
    <RESTART_IN>path/to/restart.in</RESTART_IN>
    <RESTART_OUT>path/to/restart.in</RESTART_OUT>

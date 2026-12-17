@@ -41,7 +41,7 @@ test_that("write_segmented_configs", {
       pfts = list(pft0 = list(), pft1 = list(), pft2 = list(), pft3 = list(),
                   soil = list()),
       ensemble = list(ensemble.id = "testid"),
-      model = list(binary = "", revision = "2.1.0"),
+      model = list(binary = "", revision = "2.2.0"),
       run = list(
         site = list(id = "a", name = "site1", lat = 40, lon = -88,
                     site.pft = list(veg="pft1", soil="soil")),
@@ -235,7 +235,7 @@ test_that("write_segment_configs returns unaltered job.sh when no segments remai
       modeloutdir = file.path(pth, "out"),
       pfts = list(pft1 = list(), soil = list()),
       ensemble = list(ensemble.id = "testid"),
-      model = list(binary = "", revision = "2.1.0"),
+      model = list(binary = "", revision = "2.2.0"),
       run = list(
         site = list(id = "a", name = "site1", lat = 40, lon = -88,
                     site.pft = list(veg = "pft1", soil = "soil")),

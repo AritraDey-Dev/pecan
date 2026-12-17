@@ -5,10 +5,13 @@
 ##'
 ##' @details
 ##' This restarts SIPNET by writing the analysis into the initial values in
-##' `sipnet.param`, which carries only part of the model state. It is only
-##' supported for SIPNET v1.x (`settings$model$revision` below 2.0) and stops
-##' with an error for later versions. SDA restarts from SIPNET restart files for
-##' 2.2.0 and later are tracked in PecanProject/pecan#4360.
+##' `sipnet.param`. It is only supported for SIPNET v1.x
+##' (`settings$model$revision` below 2.0) and stops with an error for later
+##' versions.
+##'
+##' Note that parameter-based restarts used by SIPNET v1
+##' do not preserve the complete model state and therefore restarted v1 simulations will differ from
+##' continuous simulations.
 ##'
 ##' @author Ann Raiho \email{araiho@@nd.edu}
 ##'
@@ -33,9 +36,7 @@ write_restart.SIPNET <- function(outdir, runid, start.time, stop.time, settings,
   if (parse_sipnet_version(settings$model$revision) >= "2.0") {
     PEcAn.logger::logger.severe(
       "write_restart.SIPNET restarts by rewriting the initial values in sipnet.param,",
-      "which is only supported for SIPNET v1.x, not", paste0(settings$model$revision, "."),
-      "SDA restarts from SIPNET restart files for 2.2.0 and later are tracked in",
-      "https://github.com/PecanProject/pecan/issues/4360"
+      "which is only supported for SIPNET v1.x, not", paste0(settings$model$revision, ".")
     )
   }
 

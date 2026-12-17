@@ -9,7 +9,12 @@
 * `write_restart.SIPNET` now stops with an error for SIPNET v2 and later. It
     restarts by rewriting the initial values in `sipnet.param`, which carries
     only part of the model state, so it is only supported for SIPNET v1.x.
-    Restarts from SIPNET restart files for 2.2.0 and later are tracked in #4360.
+* `settings$model$revision` is now read as a SemVer version: a leading `v`
+    and a pre-release or build suffix are ignored, so `v2.2.0-alpha1` is
+    2.2.0 instead of falling back to v1. Revisions that are neither a version
+    nor a legacy v1 name now stop with an error instead of defaulting to v1,
+    and SIPNET 2.0.x and 2.1.x stop with an error recommending an upgrade, as
+    PEcAn supports SIPNET v2 from 2.2.0.
 * `model2netcdf.SIPNET` now also writes `soil_organic_carbon_content`, the
     soil carbon pool alone. `TotSoilCarb` is unchanged and still includes the
     litter pool, so it is not comparable to a measured soil organic carbon
