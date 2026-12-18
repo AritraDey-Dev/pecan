@@ -9,10 +9,6 @@
 ##' (`settings$model$revision` below 2.0) and stops with an error for later
 ##' versions.
 ##'
-##' Note that parameter-based restarts used by SIPNET v1
-##' do not preserve the complete model state and therefore restarted v1 simulations will differ from
-##' continuous simulations.
-##' 
 ##' Note that parameter-based restarts used by SIPNET v1 
 ##' do not preserve the complete model state and therefore restarted v1 simulations will differ from
 ##' continuous simulations.
