@@ -1,0 +1,36 @@
+## modules/data.land/tests/testthat/test-get_event_ensemble_ids.R run against each build
+=== test-get_event_ensemble_ids.R against new build ===
+get_event_ensemble_ids: ................
+══ DONE ════════════════════════════════════════════════════════════════════════
+                                                                  test nb
+1                        ensemble ids come back sorted on their number 15
+2 ties and ids without a number sort byte by byte, whatever the locale  1
+  failed skipped error
+1      0   FALSE FALSE
+2      0   FALSE FALSE
+=== test-get_event_ensemble_ids.R against base build ===
+ids$irrigation not equal to c("irr_ens_001", "irr_ens_2", "irr_ens_10", "irr_ens_999", "irr_ens_1000").
+3/5 mismatches
+x[2]: "irr_ens_1000"
+y[2]: "irr_ens_2"
+x[3]: "irr_ens_2"
+y[3]: "irr_ens_10"
+x[5]: "irr_ens_10"
+y[5]: "irr_ens_1000"
+── 10. Failure ('test-get_event_ensemble_ids.R:34:5'): ensemble ids come back so
+ids$planting not equal to c(1L, 2L, 10L, 20L, 100L).
+5/5 mismatches (average diff: 36.4)
+[1]   2 -   1 ==   1
+[2]   1 -   2 ==  -1
+[3]  20 -  10 ==  10
+[4] 100 -  20 ==  80
+[5]  10 - 100 == -90
+  ... and 1 more
+Maximum number of 10 failures reached, some test results may be missing.
+══ DONE ════════════════════════════════════════════════════════════════════════
+                                                                  test nb
+1                        ensemble ids come back sorted on their number 15
+2 ties and ids without a number sort byte by byte, whatever the locale  1
+  failed skipped error
+1     10   FALSE FALSE
+2      1   FALSE FALSE

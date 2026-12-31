@@ -1,0 +1,15 @@
+## Locale (C vs en_US.UTF-8) and double-typed ids, fixed build
+loaded from: /tmp/nm-evtids.DtNA/lib-new 
+LC_COLLATE=C  base::sort(raw) = Base a_2 alt b_2 ens_10
+LC_COLLATE=C  get_event_ensemble_ids = a_2 b_2 ens_10 Base alt  == a_2 b_2 ens_10 Base alt: TRUE
+LC_COLLATE=en_US.UTF-8  base::sort(raw) = a_2 alt b_2 Base ens_10
+LC_COLLATE=en_US.UTF-8  get_event_ensemble_ids = a_2 b_2 ens_10 Base alt  == a_2 b_2 ens_10 Base alt: TRUE
+double ids: 0.5 1.25 2.5 3 10 [class numeric]  == 0.5 1.25 2.5 3 10: TRUE
+
+## old build
+loaded from: /tmp/nm-evtids.DtNA/lib-base 
+LC_COLLATE=C  base::sort(raw) = Base a_2 alt b_2 ens_10
+LC_COLLATE=C  get_event_ensemble_ids = b_2 ens_10 Base a_2 alt  == a_2 b_2 ens_10 Base alt: FALSE
+LC_COLLATE=en_US.UTF-8  base::sort(raw) = a_2 alt b_2 Base ens_10
+LC_COLLATE=en_US.UTF-8  get_event_ensemble_ids = b_2 alt Base ens_10 a_2  == a_2 b_2 ens_10 Base alt: FALSE
+double ids: 3 2.5 10 1.25 0.5 [class numeric]  == 0.5 1.25 2.5 3 10: FALSE

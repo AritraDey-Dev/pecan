@@ -1,0 +1,23 @@
+## Events manifest built with the dplyr code from workflows/preprocess-event-parquet/02-events-to-json.R, 5 fresh-process rebuilds per build, same parquet inputs (100 irrigation x 100 fertilization members, 200 sites, 500-row groups)
+=== new: 5 rebuilds of the events manifest from the same parquet inputs ===
+ens_001 -> irrigation=irr_ens_001 fertilization=fert_ens_1 | ens_100 -> irrigation=irr_ens_100 fertilization=fert_ens_100
+rows=100  every ens_k pairs irr #k with fert #k: TRUE  manifest md5=11fe4c25531165485e91e89f56157e86
+ens_001 -> irrigation=irr_ens_001 fertilization=fert_ens_1 | ens_100 -> irrigation=irr_ens_100 fertilization=fert_ens_100
+rows=100  every ens_k pairs irr #k with fert #k: TRUE  manifest md5=11fe4c25531165485e91e89f56157e86
+ens_001 -> irrigation=irr_ens_001 fertilization=fert_ens_1 | ens_100 -> irrigation=irr_ens_100 fertilization=fert_ens_100
+rows=100  every ens_k pairs irr #k with fert #k: TRUE  manifest md5=11fe4c25531165485e91e89f56157e86
+ens_001 -> irrigation=irr_ens_001 fertilization=fert_ens_1 | ens_100 -> irrigation=irr_ens_100 fertilization=fert_ens_100
+rows=100  every ens_k pairs irr #k with fert #k: TRUE  manifest md5=11fe4c25531165485e91e89f56157e86
+ens_001 -> irrigation=irr_ens_001 fertilization=fert_ens_1 | ens_100 -> irrigation=irr_ens_100 fertilization=fert_ens_100
+rows=100  every ens_k pairs irr #k with fert #k: TRUE  manifest md5=11fe4c25531165485e91e89f56157e86
+=== base: 5 rebuilds of the events manifest from the same parquet inputs ===
+ens_001 -> irrigation=irr_ens_095 fertilization=fert_ens_50 | ens_100 -> irrigation=irr_ens_066 fertilization=fert_ens_92
+rows=100  every ens_k pairs irr #k with fert #k: FALSE  manifest md5=487079cf2396ad0e9f9091bb0405ff63
+ens_001 -> irrigation=irr_ens_081 fertilization=fert_ens_53 | ens_100 -> irrigation=irr_ens_006 fertilization=fert_ens_28
+rows=100  every ens_k pairs irr #k with fert #k: FALSE  manifest md5=fee92c2d0c34ff96621d20e17c109b03
+ens_001 -> irrigation=irr_ens_096 fertilization=fert_ens_65 | ens_100 -> irrigation=irr_ens_048 fertilization=fert_ens_57
+rows=100  every ens_k pairs irr #k with fert #k: FALSE  manifest md5=f1678276feff0c2eaa4291be04684110
+ens_001 -> irrigation=irr_ens_045 fertilization=fert_ens_39 | ens_100 -> irrigation=irr_ens_085 fertilization=fert_ens_75
+rows=100  every ens_k pairs irr #k with fert #k: FALSE  manifest md5=77840bb669d554a19ca369a0f4d07d3e
+ens_001 -> irrigation=irr_ens_033 fertilization=fert_ens_39 | ens_100 -> irrigation=irr_ens_049 fertilization=fert_ens_58
+rows=100  every ens_k pairs irr #k with fert #k: FALSE  manifest md5=4a2aa0ce842bc63df85afdae48a00ce7

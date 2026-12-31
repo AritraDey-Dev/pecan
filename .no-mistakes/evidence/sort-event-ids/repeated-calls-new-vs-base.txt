@@ -1,0 +1,39 @@
+## Repeated calls, hand-worked oracle (fixed build = worktree HEAD)
+PEcAn.data.land loaded from: /tmp/nm-evtids.DtNA/lib-new 
+call 1 irrigation: irr_ens_001 irr_ens_2 irr_ens_10 irr_ens_999 irr_ens_1000
+call 1 planting  : 1 2 10 20 100  [class integer]
+call 1 harvest   : _NO_EVENT_ENSEMBLE
+call 2 irrigation: irr_ens_001 irr_ens_2 irr_ens_10 irr_ens_999 irr_ens_1000
+call 2 planting  : 1 2 10 20 100  [class integer]
+call 2 harvest   : _NO_EVENT_ENSEMBLE
+call 3 irrigation: irr_ens_001 irr_ens_2 irr_ens_10 irr_ens_999 irr_ens_1000
+call 3 planting  : 1 2 10 20 100  [class integer]
+call 3 harvest   : _NO_EVENT_ENSEMBLE
+call 4 irrigation: irr_ens_001 irr_ens_2 irr_ens_10 irr_ens_999 irr_ens_1000
+call 4 planting  : 1 2 10 20 100  [class integer]
+call 4 harvest   : _NO_EVENT_ENSEMBLE
+call 5 irrigation: irr_ens_001 irr_ens_2 irr_ens_10 irr_ens_999 irr_ens_1000
+call 5 planting  : 1 2 10 20 100  [class integer]
+call 5 harvest   : _NO_EVENT_ENSEMBLE
+event_paths= irr: irr_ens_001 irr_ens_2 irr_ens_10 irr_ens_999 irr_ens_1000 
+MATCHES HAND-WORKED ORACLE ON EVERY CALL: TRUE 
+
+## Same fixture, old build (base 6dcf0f473) - order changes every call
+PEcAn.data.land loaded from: /tmp/nm-evtids.DtNA/lib-base 
+call 1 irrigation: irr_ens_10 irr_ens_999 irr_ens_2 irr_ens_1000 irr_ens_001
+call 1 planting  : 1 100 10 20 2  [class integer]
+call 1 harvest   : _NO_EVENT_ENSEMBLE
+call 2 irrigation: irr_ens_10 irr_ens_999 irr_ens_001 irr_ens_2 irr_ens_1000
+call 2 planting  : 1 20 10 2 100  [class integer]
+call 2 harvest   : _NO_EVENT_ENSEMBLE
+call 3 irrigation: irr_ens_999 irr_ens_2 irr_ens_001 irr_ens_10 irr_ens_1000
+call 3 planting  : 1 100 20 10 2  [class integer]
+call 3 harvest   : _NO_EVENT_ENSEMBLE
+call 4 irrigation: irr_ens_10 irr_ens_2 irr_ens_1000 irr_ens_999 irr_ens_001
+call 4 planting  : 20 1 100 2 10  [class integer]
+call 4 harvest   : _NO_EVENT_ENSEMBLE
+call 5 irrigation: irr_ens_1000 irr_ens_10 irr_ens_001 irr_ens_999 irr_ens_2
+call 5 planting  : 2 10 100 1 20  [class integer]
+call 5 harvest   : _NO_EVENT_ENSEMBLE
+event_paths= irr: irr_ens_001 irr_ens_1000 irr_ens_2 irr_ens_10 irr_ens_999 
+MATCHES HAND-WORKED ORACLE ON EVERY CALL: FALSE 
