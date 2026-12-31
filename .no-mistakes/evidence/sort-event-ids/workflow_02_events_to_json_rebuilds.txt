@@ -1,0 +1,27 @@
+# workflows/preprocess-event-parquet/02-events-to-json.R run twice per version on byte-identical _output/ inputs
+# (60 irrigation + 60 fertilization members, 6 sites; all 60 events JSONs per run passed validate_events_json)
+BASE develop run1 ens_001: site 0 irrigation member irr_ens_30, fertilization member fert_ens_27, md5 10e3db204aff786acd553b02f0837e15
+BASE develop run1 ens_002: site 0 irrigation member irr_ens_9, fertilization member fert_ens_13, md5 32731d624ef776c97c20e96a61ea81f3
+BASE develop run1 ens_060: site 0 irrigation member irr_ens_10, fertilization member fert_ens_4, md5 e6c131f0fdb7c150f6e72cc30bc57d6f
+BASE develop run2 ens_001: site 0 irrigation member irr_ens_8, fertilization member fert_ens_44, md5 17af0d3375fec7e37805c30f9bd3ab08
+BASE develop run2 ens_002: site 0 irrigation member irr_ens_27, fertilization member fert_ens_11, md5 1d7c4c0a6ac0ebeba667687b9eccf257
+BASE develop run2 ens_060: site 0 irrigation member irr_ens_20, fertilization member fert_ens_57, md5 7d95fb6fdd1e9ad4673a2f6d1b37f1a6
+
+CHANGE run1 ens_001: site 0 irrigation member irr_ens_1, fertilization member fert_ens_1, md5 60fa9e63bf8c1c1ee32b7c235c770d5f
+CHANGE run1 ens_002: site 0 irrigation member irr_ens_2, fertilization member fert_ens_2, md5 9c76ca28a2a3abc515ce206ce31e7521
+CHANGE run1 ens_060: site 0 irrigation member irr_ens_60, fertilization member fert_ens_60, md5 446db27f224d7a2685092083fccd13ef
+CHANGE run2 ens_001: site 0 irrigation member irr_ens_1, fertilization member fert_ens_1, md5 b388d82dd9bc0043acf79b4d09ddf331
+CHANGE run2 ens_002: site 0 irrigation member irr_ens_2, fertilization member fert_ens_2, md5 ad105640fc2efb142fe28d03c428fdae
+CHANGE run2 ens_060: site 0 irrigation member irr_ens_60, fertilization member fert_ens_60, md5 4beda69361d964c8304234c8eefaea5a
+
+# full _events/ directory digest per run
+base run1: 1546662f34ed91fe542c14306b9eaf8e  -
+base run2: f2f83c5c55487c08946f0db3626e5286  -
+new run1: 1f1cb649f0fed636943ae2dd9c2d0046  -
+new run2: bf85245761265c6054dd25f47fcf3fd9  -
+# CHANGE run1 vs run2
+60 files; byte-identical: 0; identical after ordering sites by site_id: 60
+ens_001 site order run1: 10 100 1000 1 0 100005 | run2: 0 10 100005 1 100 1000 
+# BASE run1 vs run2
+60 files; byte-identical: 0; identical after ordering sites by site_id: 0
+ens_001 site order run1: 1000 0 10 1 100 100005 | run2: 1000 1 100005 100 10 0 
