@@ -1,0 +1,46 @@
+[
+  {
+    "pecan_events_version": "0.1.2",
+    "site_id": "1",
+    "events": [
+      {
+        "date": "2020-04-01",
+        "nh4_n_kg_m2": 0.001,
+        "event_type": "fertilization"
+      },
+      {
+        "date": "2020-09-01",
+        "frac_above_removed_0to1": 0.5,
+        "event_type": "harvest"
+      },
+      {
+        "date": "2020-06-01",
+        "amount_mm": 1,
+        "method": "soil",
+        "event_type": "irrigation"
+      }
+    ]
+  },
+  {
+    "pecan_events_version": "0.1.2",
+    "site_id": "10",
+    "events": [
+      {
+        "date": "2020-04-01",
+        "nh4_n_kg_m2": 0.001,
+        "event_type": "fertilization"
+      },
+      {
+        "date": "2020-09-01",
+        "frac_above_removed_0to1": 0.5,
+        "event_type": "harvest"
+      },
+      {
+        "date": "2020-06-01",
+        "amount_mm": 1,
+        "method": "soil",
+        "event_type": "irrigation"
+      }
+    ]
+  }
+]

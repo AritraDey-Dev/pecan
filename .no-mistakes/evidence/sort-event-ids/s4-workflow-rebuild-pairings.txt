@@ -1,0 +1,47 @@
+== base rebuild 1 (validation log tail: 28 lines; errors: 0)
+events_ens_001.json irrigation=irr_ens_2 fertilization=fert_ens_1
+events_ens_002.json irrigation=irr_ens_12 fertilization=fert_ens_6
+events_ens_003.json irrigation=irr_ens_8 fertilization=fert_ens_4
+events_ens_004.json irrigation=irr_ens_7 fertilization=fert_ens_10
+== base rebuild 2 (validation log tail: 28 lines; errors: 0)
+events_ens_001.json irrigation=irr_ens_9 fertilization=fert_ens_9
+events_ens_002.json irrigation=irr_ens_3 fertilization=fert_ens_10
+events_ens_003.json irrigation=irr_ens_8 fertilization=fert_ens_12
+events_ens_004.json irrigation=irr_ens_12 fertilization=fert_ens_5
+== base rebuild 3 (validation log tail: 28 lines; errors: 0)
+events_ens_001.json irrigation=irr_ens_6 fertilization=fert_ens_8
+events_ens_002.json irrigation=irr_ens_9 fertilization=fert_ens_3
+events_ens_003.json irrigation=irr_ens_3 fertilization=fert_ens_11
+events_ens_004.json irrigation=irr_ens_12 fertilization=fert_ens_9
+== target rebuild 1 (validation log tail: 28 lines; errors: 0)
+events_ens_001.json irrigation=irr_ens_1 fertilization=fert_ens_1
+events_ens_002.json irrigation=irr_ens_2 fertilization=fert_ens_2
+events_ens_003.json irrigation=irr_ens_3 fertilization=fert_ens_3
+events_ens_004.json irrigation=irr_ens_4 fertilization=fert_ens_4
+== target rebuild 2 (validation log tail: 28 lines; errors: 0)
+events_ens_001.json irrigation=irr_ens_1 fertilization=fert_ens_1
+events_ens_002.json irrigation=irr_ens_2 fertilization=fert_ens_2
+events_ens_003.json irrigation=irr_ens_3 fertilization=fert_ens_3
+events_ens_004.json irrigation=irr_ens_4 fertilization=fert_ens_4
+== target rebuild 3 (validation log tail: 28 lines; errors: 0)
+events_ens_001.json irrigation=irr_ens_1 fertilization=fert_ens_1
+events_ens_002.json irrigation=irr_ens_2 fertilization=fert_ens_2
+events_ens_003.json irrigation=irr_ens_3 fertilization=fert_ens_3
+events_ens_004.json irrigation=irr_ens_4 fertilization=fert_ens_4
+
+base: distinct full manifests across 3 rebuilds = 3
+target: distinct full manifests across 3 rebuilds = 1
+
+target rebuild 1 full pairing:
+events_ens_001.json irrigation=irr_ens_1 fertilization=fert_ens_1
+events_ens_002.json irrigation=irr_ens_2 fertilization=fert_ens_2
+events_ens_003.json irrigation=irr_ens_3 fertilization=fert_ens_3
+events_ens_004.json irrigation=irr_ens_4 fertilization=fert_ens_4
+events_ens_005.json irrigation=irr_ens_5 fertilization=fert_ens_5
+events_ens_006.json irrigation=irr_ens_6 fertilization=fert_ens_6
+events_ens_007.json irrigation=irr_ens_7 fertilization=fert_ens_7
+events_ens_008.json irrigation=irr_ens_8 fertilization=fert_ens_8
+events_ens_009.json irrigation=irr_ens_9 fertilization=fert_ens_9
+events_ens_010.json irrigation=irr_ens_10 fertilization=fert_ens_10
+events_ens_011.json irrigation=irr_ens_11 fertilization=fert_ens_11
+events_ens_012.json irrigation=irr_ens_12 fertilization=fert_ens_12

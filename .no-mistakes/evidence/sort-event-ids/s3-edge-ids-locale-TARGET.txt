@@ -1,0 +1,10 @@
+
+LC_COLLATE=en_US.UTF-8  distinct orderings over 10 calls: 1
+  returned: "ens_001" "ens_01" "ens_1" "a_2" "b_2" "ENS_9" "ens_9" "ens_10" "1000" "Base" "alt" "x1y" "zz" "NA" 
+  identical to hand-worked oracle: TRUE 
+  locale-aware sort(), for contrast: "1000" "a_2" "alt" "b_2" "Base" "ens_001" "ens_01" "ens_1" "ens_10" "ens_9" "ENS_9" "x1y" "zz" "NA" 
+
+LC_COLLATE=C  distinct orderings over 10 calls: 1
+  returned: "ens_001" "ens_01" "ens_1" "a_2" "b_2" "ENS_9" "ens_9" "ens_10" "1000" "Base" "alt" "x1y" "zz" "NA" 
+  identical to hand-worked oracle: TRUE 
+  locale-aware sort(), for contrast: "1000" "Base" "ENS_9" "a_2" "alt" "b_2" "ens_001" "ens_01" "ens_1" "ens_10" "ens_9" "x1y" "zz" "NA" 

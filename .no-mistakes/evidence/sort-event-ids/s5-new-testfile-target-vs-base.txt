@@ -1,0 +1,36 @@
+===== test-get_event_ensemble_ids.R against target build
+loaded: /tmp/nmtest-rj14vt/lib-target/PEcAn.data.land 
+get_event_ensemble_ids: ................
+══ DONE ════════════════════════════════════════════════════════════════════════
+                                                                  test nb
+1                        ensemble ids come back sorted on their number 15
+2 ties and ids without a number sort byte by byte, whatever the locale  1
+  failed skipped error
+1      0   FALSE FALSE
+2      0   FALSE FALSE
+===== test-get_event_ensemble_ids.R against base build
+4/5 mismatches
+x[1]: "irr_ens_999"
+y[1]: "irr_ens_001"
+x[2]: "irr_ens_10"
+y[2]: "irr_ens_2"
+x[3]: "irr_ens_001"
+y[3]: "irr_ens_10"
+x[4]: "irr_ens_2"
+y[4]: "irr_ens_999"
+── 10. Failure ('test-get_event_ensemble_ids.R:34:5'): ensemble ids come back so
+ids$planting not identical to c(1L, 2L, 10L, 20L, 100L).
+4/5 mismatches (average diff: 49.5)
+[1]   2 -   1 ==   1
+[2] 100 -   2 ==  98
+[3]   1 -  10 ==  -9
+[5]  10 - 100 == -90
+  ... and 1 more
+Maximum number of 10 failures reached, some test results may be missing.
+══ DONE ════════════════════════════════════════════════════════════════════════
+                                                                  test nb
+1                        ensemble ids come back sorted on their number 15
+2 ties and ids without a number sort byte by byte, whatever the locale  1
+  failed skipped error
+1     10   FALSE FALSE
+2      1   FALSE FALSE

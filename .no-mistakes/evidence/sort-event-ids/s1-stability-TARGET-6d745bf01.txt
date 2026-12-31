@@ -1,0 +1,23 @@
+package loaded from: /tmp/nmtest-rj14vt/lib-target/PEcAn.data.land 
+LC_COLLATE: en_US.UTF-8 
+
+[fertilization] class=numeric length=4 distinct orderings over 25 calls: 1
+  first 6 (call 1):  0.75  2.00  2.50 10.00 
+  last 3  (call 1):  2.0  2.5 10.0 
+
+[harvest] class=character length=1 distinct orderings over 25 calls: 1
+  first 6 (call 1): _NO_EVENT_ENSEMBLE 
+  last 3  (call 1): _NO_EVENT_ENSEMBLE 
+
+[irrigation] class=character length=1200 distinct orderings over 25 calls: 1
+  first 6 (call 1): irr_ens_1 irr_ens_2 irr_ens_3 irr_ens_4 irr_ens_5 irr_ens_6 
+  last 3  (call 1): irr_ens_1198 irr_ens_1199 irr_ens_1200 
+
+[planting] class=integer length=5 distinct orderings over 25 calls: 1
+  first 6 (call 1):   1   2  10  20 100 
+  last 3  (call 1):  10  20 100 
+
+irrigation equals irr_ens_1..irr_ens_1200 in numeric order on every call: TRUE 
+planting identical to c(1L,2L,10L,20L,100L) on every call: TRUE 
+fertilization identical to c(0.75,2,2.5,10) on every call: TRUE 
+harvest identical to '_NO_EVENT_ENSEMBLE' on every call: TRUE 

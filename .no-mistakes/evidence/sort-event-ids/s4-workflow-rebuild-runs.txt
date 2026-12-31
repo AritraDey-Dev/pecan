@@ -1,0 +1,12 @@
+loaded: /tmp/nmtest-rj14vt/lib-base/PEcAn.data.land 
+base rebuild 1: workflow exit 0
+loaded: /tmp/nmtest-rj14vt/lib-base/PEcAn.data.land 
+base rebuild 2: workflow exit 0
+loaded: /tmp/nmtest-rj14vt/lib-base/PEcAn.data.land 
+base rebuild 3: workflow exit 0
+loaded: /tmp/nmtest-rj14vt/lib-target/PEcAn.data.land 
+target rebuild 1: workflow exit 0
+loaded: /tmp/nmtest-rj14vt/lib-target/PEcAn.data.land 
+target rebuild 2: workflow exit 0
+loaded: /tmp/nmtest-rj14vt/lib-target/PEcAn.data.land 
+target rebuild 3: workflow exit 0
